@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 /**
@@ -6,8 +7,9 @@ declare(strict_types=1);
  */
 function serviceStatus(string $serviceName): string
 {
-    return "Servizio {$serviceName}: pronto";
+    return "Servizio {$serviceName}: PRONTO";
 }
 
 $serviceName = $argv[1] ?? 'demo';
 echo serviceStatus($serviceName) . PHP_EOL;
+
